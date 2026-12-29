@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Sunset:** This project is no longer maintained.
+> Use `llm4free` for maintained provider tooling.
+
 # GeminiCLI SDK
 
 A **multi-language SDK** for Google Gemini Code Assist API, inspired by the [GitHub Copilot SDK](https://github.com/github/copilot-sdk).
